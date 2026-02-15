@@ -1,0 +1,2 @@
+--Reprendre la synchronisation Dans AG 
+ALTER DATABASE [MaBase] SET HADR RESUME;
